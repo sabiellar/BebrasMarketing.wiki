@@ -66,6 +66,9 @@ Foster an active community around Bebras Pandai by encouraging user-generated co
 **Next steps:**
 
 Identify relevant stakeholders for the marketing team.
+
 Decide on the priority level of each phase of marketing.
+
 Assign tasks and responsibility based on LACE Framework. LACE stands for Lead, Assist, Consult, and Execute. 
+
 Determine project timeline and OKRs, or use PDCA Cycle. "Plan-Do-Check-Act" (PDCA) cycle.
