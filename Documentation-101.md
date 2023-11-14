@@ -8,9 +8,9 @@ The challenge we're facing revolves around the lack of seamless integration and 
 
 **The primary goals identified are:**
 
-> Increase user base for Bebras Pandai.
-> Create GTM strategy for Bebras Pandai.
-> Scale up TLX's monthly users.
+## Increase user base for Bebras Pandai.
+## Create GTM strategy for Bebras Pandai.
+## Scale up TLX's monthly users.
 
 
 **Progress Update:**
